@@ -1,6 +1,7 @@
 # Ex08 Event Registration Web Application
-## Date:
-
+## Date:5/12/2026
+## Name:Kamalesh SR
+## Reg No: 26009583
 ## AIM:
 To design, develop and deploy a web application for event registration using Figma UI tool.
 
@@ -52,16 +53,33 @@ Select the specific frame while generating code using Anima plugin.
     </select>
 
     <button class="register-button" type="submit">Register Now</button>
+## Added in HTML
 
-## Added in html </form>document.getElementById("registrationForm").addEventListener("submit", function(event) {
+```html
+<p id="message"></p>
+
+<script>
+document.getElementById("registrationForm").addEventListener("submit", function(event) {
     event.preventDefault();
     document.getElementById("message").innerHTML = "Registration Successful!";
-})<p id="message"></p>
-## Added in style .name-label, .email-label, .event-label
+});
+</script>
+```
+
+## Added in CSS (style.css)
+
+```css
+.name-label, .email-label, .event-label
+
 .text-wrapper-2, .text-wrapper-3, .text-wrapper-4
+
 .register-button
+
 .register-button:hover
+
 #message
+```
+## In Figma
 
 <img width="1920" height="1080" alt="Screenshot (91)" src="https://github.com/user-attachments/assets/767a03f2-395d-4888-a2f8-833917192c30" />
 
