@@ -34,10 +34,50 @@ Link frames to show navigation or interactions.
 Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
+## adjusted anima codes for registration form
+## Added in html <form id="registrationForm">
+
+    <label class="name-label">Name:</label>
+    <input class="text-wrapper-2" type="text" placeholder="Your Name" required>
+
+    <label class="email-label">Email:</label>
+    <input class="text-wrapper-3" type="text" placeholder="Your Email">
+
+    <label class="event-label">Event:</label>
+    <select class="text-wrapper-4" required>
+        <option value="">Select Event</option>
+        <option>Tech Fest 1</option>
+        <option>Tech Fest 2</option>
+        <option>Tech Fest 3</option>
+    </select>
+
+    <button class="register-button" type="submit">Register Now</button>
+
+</form>
+document.getElementById("registrationForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+    document.getElementById("message").innerHTML = "Registration Successful!";
+});
+
+
+<p id="message"></p>
+ ## Added in style.css
+ .name-label, .email-label, .event-label
+.text-wrapper-2, .text-wrapper-3, .text-wrapper-4
+.register-button
+.register-button:hover
+#message
+
+<img width="1920" height="1080" alt="Screenshot (91)" src="https://github.com/user-attachments/assets/767a03f2-395d-4888-a2f8-833917192c30" />
+
+<img width="1920" height="1080" alt="Screenshot (95)" src="https://github.com/user-attachments/assets/697021df-61bf-44a6-be9c-eef298826f7d" />
+
+<img width="1920" height="1080" alt="Screenshot (97)" src="https://github.com/user-attachments/assets/d8b1009b-e866-4d2a-9309-711b3c4e3ae8" />
 
 
 ## OUTPUT:
 
+<img width="1920" height="1080" alt="Screenshot (94)" src="https://github.com/user-attachments/assets/da6978c4-4055-4ab6-86ce-810b423d8590" />
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.
