@@ -53,16 +53,11 @@ Select the specific frame while generating code using Anima plugin.
 
     <button class="register-button" type="submit">Register Now</button>
 
-</form>
-document.getElementById("registrationForm").addEventListener("submit", function(event) {
+## Added in html </form>document.getElementById("registrationForm").addEventListener("submit", function(event) {
     event.preventDefault();
     document.getElementById("message").innerHTML = "Registration Successful!";
-});
-
-
-<p id="message"></p>
- ## Added in style.css
- .name-label, .email-label, .event-label
+})<p id="message"></p>
+## Added in style .name-label, .email-label, .event-label
 .text-wrapper-2, .text-wrapper-3, .text-wrapper-4
 .register-button
 .register-button:hover
